@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="d8I3Kma480KBg8FgUgVdAQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/search" CVScreenId="4da5bd5f-c9bb-4a6f-b076-4b931acdb9b5" CvTextArea="236, 550, 120, 27" CvTextArgument="YouTube" CvType="Text" DesignTimeRectangle="239, 546, 116, 37" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='YouTube' parentid='b_results' tag='A' /&gt;" Guid="6984762c-cec9-4562-8e46-fed8440536b1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='youtube - Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4da5bd5f-c9bb-4a6f-b076-4b931acdb9b5" CvTextArea="280, 520, 206, 22" CvTextArgument="https://www.youtube.com" CvType="Text" DesignTimeRectangle="284, 517, 200, 25" FuzzySelectorArgument="&lt;webctrl tag='CITE' type='' class='' aaname='https://www.youtube.com' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='https://www.youtube.com' /&gt;" Guid="a059870b-d9cd-4948-b082-9e7f2ccf7101" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d59c7e63defc9854756a6ef8d29dc62f.png" xmlns="">0K0fgOOUuLEmvSYRJAUgzVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

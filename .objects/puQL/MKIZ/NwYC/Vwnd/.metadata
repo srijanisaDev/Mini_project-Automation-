@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Study Music Alpha Waves…",
+  "Type": "Element",
+  "Id": "VwndMl_O7EORvLfGzDhlbA",
+  "Reference": "u86azGkrdkW2aqeBEyS2mA/VwndMl_O7EORvLfGzDhlbA",
+  "ParentRef": "u86azGkrdkW2aqeBEyS2mA/NwYCcZf-4USOJl01khaiMA",
+  "Created": "2025-08-13T13:53:05.7820085Z",
+  "Updated": "2025-08-13T13:53:05.7820085Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

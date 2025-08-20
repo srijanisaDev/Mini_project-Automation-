@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IqieZIRfYk6ROcgV3nmi2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="youtube.com" CVScreenId="5a7e0151-cd02-4a29-8feb-a4289483ca5a" CvElementArea="359, 9, 304, 43" CvTextArea="402, 20, 97, 16" CvTextArgument="(290) YouTube" CvType="Button" DesignTimeRectangle="352, 9, 320, 44" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='(290) YouTube - Microsoft Edge' role='pane' /&gt;&lt;ctrl idx='2' name='Tab bar' role='page tab list' /&gt;&lt;ctrl name='(290) YouTube' role='page tab' /&gt;" Guid="63bf19d6-dee3-4816-89e9-0d5d5f464d00" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='(290) YouTube and 1 more page - Personal - Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6bfce7f9f98a80fd2d8a1b4360b2a7cd.png" xmlns="">00Csi1kbEIUqp8wjMwmj7NQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

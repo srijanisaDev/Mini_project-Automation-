@@ -1,0 +1,14 @@
+﻿{
+  "Name": "YouTube",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ak1stlRuSEKgmZEuqeSL0w",
+  "Reference": "u86azGkrdkW2aqeBEyS2mA/ak1stlRuSEKgmZEuqeSL0w",
+  "ParentRef": "u86azGkrdkW2aqeBEyS2mA/NwYCcZf-4USOJl01khaiMA",
+  "Created": "2025-08-13T13:34:07.1188983Z",
+  "Updated": "2025-08-13T13:34:07.1188983Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

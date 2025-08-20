@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HjepcNtwGk2VKoJZ1WuxGg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="youtube.com" CVScreenId="2e52b87c-1aa1-46d8-b1fd-629a1c4c839d" CvElementArea="560, 165, 674, 54" CvType="InputBox" DesignTimeRectangle="583, 177, 644, 30" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="861857ae-f0e8-4f14-bf8a-88bc9c095a51" ScopeSelectorArgument="&lt;html app='msedge.exe' title='(290) YouTube' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2e52b87c-1aa1-46d8-b1fd-629a1c4c839d" CvElementArea="1230, 165, 83, 54" CvType="Button" DesignTimeRectangle="1257, 177, 30, 30" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;ytd-app&amp;gt;div&amp;gt;div&amp;gt;ytd-masthead&amp;gt;div&amp;gt;div&amp;gt;yt-searchbox&amp;gt;button&amp;gt;span&amp;gt;span&amp;gt;div' parentid='center' tag='DIV' /&gt;" Guid="cba70fda-36f3-414c-9e6a-031235f34748" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="33f91e24ce0859f470c9d990be7dfb68.png" xmlns="">0BkvzS53lXkOzudFhjPSE8A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

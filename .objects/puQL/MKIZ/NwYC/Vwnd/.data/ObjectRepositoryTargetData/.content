@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6OA_PHGGMUSMc7oJm7jctg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="youtube.com/results" DesignTimeRectangle="711, 549, 493, 92" FullSelectorArgument="&lt;webctrl aria-label='Study Music Alpha Waves: Relaxing Studying Music, Brain Power, Focus Concentration Music, ☯161 2 hours, 59 minutes' tag='YT-FORMATTED-STRING' /&gt;" Guid="269adf79-fb15-4cfb-9be0-1d1d0f3e2657" ScopeSelectorArgument="&lt;html app='msedge.exe' title='(290) focus music - YouTube' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4e222767911f25cc720ed16950c8e9a7.png" xmlns="">0XweL1r4DQkixahPg2AEdmg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

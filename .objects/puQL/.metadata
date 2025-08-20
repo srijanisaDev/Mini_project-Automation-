@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge New tab",
+  "Type": "App",
+  "Id": "puQLSh_3ok61Nj_j_walTA",
+  "Reference": "u86azGkrdkW2aqeBEyS2mA/puQLSh_3ok61Nj_j_walTA",
+  "Created": "2025-08-13T13:30:20.6902464Z",
+  "Updated": "2025-08-13T13:30:20.6902464Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
